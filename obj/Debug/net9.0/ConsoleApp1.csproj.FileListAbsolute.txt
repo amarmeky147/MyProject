@@ -1,0 +1,14 @@
+E:\project_iti\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.exe
+E:\project_iti\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+E:\project_iti\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+E:\project_iti\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.dll
+E:\project_iti\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.pdb
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.dll
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\refint\ConsoleApp1.dll
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.pdb
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+E:\project_iti\ConsoleApp1\obj\Debug\net9.0\ref\ConsoleApp1.dll
